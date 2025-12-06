@@ -1,0 +1,7 @@
+{
+  "name": "Panika English AI",
+  "description": "An interactive English learning platform powered by Gemini, featuring AI tutoring, lesson generation, and quizzes. Developed by Panika.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
